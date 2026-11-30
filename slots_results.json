@@ -6,23 +6,27 @@
  "first_snapshot_ct": "2026-10-31T00:00:00-05:00",
  "next_snapshot_ct": "2026-12-01T00:00:00-06:00",
  "free_spins": {
+  "h:85aea5fc1bf4ed6d": {
+   "granted": 2,
+   "used": 0
+  },
+  "h:8f8ff34709118778": {
+   "granted": 1,
+   "used": 0
+  },
   "h:c07ea9daaecc29bf": {
    "granted": 1,
    "used": 1
+  },
+  "h:d590e8424441c039": {
+   "granted": 1,
+   "used": 0
   },
   "h:e143328a7bc7a0b5": {
    "granted": 2,
    "used": 0
   },
-  "h:15900289512af046": {
-   "granted": 1,
-   "used": 0
-  },
-  "h:85aea5fc1bf4ed6d": {
-   "granted": 2,
-   "used": 0
-  },
-  "h:71a6e156a041bc1a": {
+  "h:ee77defd2d3dc88e": {
    "granted": 1,
    "used": 0
   },
@@ -30,19 +34,15 @@
    "granted": 4,
    "used": 3
   },
-  "h:d590e8424441c039": {
+  "h:71a6e156a041bc1a": {
    "granted": 1,
    "used": 0
   },
-  "h:ee77defd2d3dc88e": {
+  "h:15900289512af046": {
    "granted": 1,
    "used": 0
   },
   "h:e77d41222da702ca": {
-   "granted": 1,
-   "used": 0
-  },
-  "h:8f8ff34709118778": {
    "granted": 1,
    "used": 0
   }
@@ -1622,5 +1622,5 @@
    "offers": []
   }
  ],
- "updated": "2026-11-26T00:50:17.325822+00:00"
+ "updated": "2026-11-30T23:51:01.874289+00:00"
 }
