@@ -1620,7 +1620,53 @@
    "grand": false,
    "semi_grand": false,
    "offers": []
+  },
+  {
+   "t": 1797550269.8522224,
+   "tx": "675C0E7154959782DEA77F118302D7544CCAF6646F815767E3E5A492C585C6A4",
+   "ledger_index": 109060097,
+   "wh": "h:6eb3f26069855ee7",
+   "wallet": "rNUH\u2026hix",
+   "mode": "PAID:1",
+   "delivered": "500000",
+   "action": "lose",
+   "n": 1,
+   "spins": [
+    {
+     "i": 0,
+     "hash": "675C0E7154959782DEA77F118302D7544CCAF6646F815767E3E5A492C585C6A4",
+     "win": false,
+     "reels": [
+      "glasses",
+      "hat",
+      "gold"
+     ],
+     "prize": {},
+     "ticket": null,
+     "jackpot": false,
+     "grand": false,
+     "semi_grand": false,
+     "pool": null,
+     "offers": []
+    }
+   ],
+   "ledger_hash": "99128DED285FE5DA6C024707B0AC0509AB4C3F8FEE25A8C3ADD5733092077091",
+   "close_unix": 1797550262,
+   "pool_size": 102,
+   "pool_sha256": "2da0e5a8014375e9b6ee92f15da01c67ef5d0ecbb292a23a82661144bf92c62b",
+   "pool": null,
+   "reels": [
+    "glasses",
+    "hat",
+    "gold"
+   ],
+   "prize": {},
+   "ticket": null,
+   "jackpot": false,
+   "grand": false,
+   "semi_grand": false,
+   "offers": []
   }
  ],
- "updated": "2026-12-10T22:40:03.674987+00:00"
+ "updated": "2026-12-17T23:31:15.916810+00:00"
 }
