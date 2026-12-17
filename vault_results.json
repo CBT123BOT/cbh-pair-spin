@@ -5,9 +5,9 @@
   "d1": 3,
   "d2_plus": 2
  },
- "stash_left": 13949,
- "coins_left": 13949,
- "giveaway_stash_in_wallet": 95,
+ "stash_left": 13946,
+ "coins_left": 13946,
+ "giveaway_stash_in_wallet": 98,
  "used_pairs": {
   "0907": {
    "holder": "rHcx\u2026ewT",
@@ -157,11 +157,11 @@
  "mn": {
   "open": true,
   "total": 14160,
-  "minted_total": 211,
-  "remaining": 13949,
+  "minted_total": 214,
+  "remaining": 13946,
   "first_wave_until": 4248,
-  "left_at_first_price": 4106,
-  "site_minted": 142,
+  "left_at_first_price": 4103,
+  "site_minted": 145,
   "special_on": true,
   "first_price_xrp": "1.11",
   "normal_price_xrp": "3.33",
@@ -2530,8 +2530,83 @@
      "mint_tx": "51A0BB7BF21D57A9CB13A015FE86B8628D04A15B97669E99A3C2A2A936735D16"
     }
    ]
+  },
+  {
+   "t": 1797549260.3659706,
+   "time_utc": "2026-12-17T23:14:20.366001+00:00",
+   "payment_tx": "A3D5E598B58F55A28D4405DA12C819C1B2FE8FC2B524D3B50CF3A65FB2D6C6E1",
+   "ledger_index": 109059836,
+   "buyer": "rNUH\u2026hix",
+   "delivered": "3330000",
+   "action": "mn_mint",
+   "qty": 3,
+   "wave": "first",
+   "price_xrp": "1.11",
+   "ledger_hash": "C8A8FC6659726A7ECDCA7D523BF09B0B79639FD8FD798692322575D49CCA234E",
+   "picks": [
+    {
+     "i": 0,
+     "type": "mint",
+     "coin": 3108,
+     "metal": "Copper",
+     "uri": "ipfs://bafybeidmhjsm45ld37ve7xcajuvmkzwetdifhxiyylr7mfqusgczga7hzi/3108.json",
+     "pool_size": 4038,
+     "index": 880,
+     "status": "offered",
+     "attempts": [
+      {
+       "hash": "F2BA8394D3AFC8BC6F04870EEECA23C6329CE3AB4BF512334B9A87528FA18DD9",
+       "lls": 109059857,
+       "seq": 107412746
+      }
+     ],
+     "nft_id": "00181770992DB95F47B7A516192A895CCF7E2789C11673738740EC590666F3BF",
+     "offer_id": "941A65617DE6744BD8183DD1CF6BC5C20BC65CEE1DC4F50D8912740062F363B5",
+     "mint_tx": "F2BA8394D3AFC8BC6F04870EEECA23C6329CE3AB4BF512334B9A87528FA18DD9"
+    },
+    {
+     "i": 1,
+     "type": "mint",
+     "coin": 2025,
+     "metal": "Copper",
+     "uri": "ipfs://bafybeidmhjsm45ld37ve7xcajuvmkzwetdifhxiyylr7mfqusgczga7hzi/2025.json",
+     "pool_size": 4037,
+     "index": 574,
+     "status": "offered",
+     "attempts": [
+      {
+       "hash": "2FE1558E894627621586710C845A04D06EFC7A1475281DE7D423792388E43883",
+       "lls": 109059859,
+       "seq": 107412747
+      }
+     ],
+     "nft_id": "00181770992DB95F47B7A516192A895CCF7E2789C11673739E26BD580666F3C0",
+     "offer_id": "EEF981F39B37930882D3D7998D57275DDEE1D98443AB057FBBDFC0435A776BFD",
+     "mint_tx": "2FE1558E894627621586710C845A04D06EFC7A1475281DE7D423792388E43883"
+    },
+    {
+     "i": 2,
+     "type": "mint",
+     "coin": 8674,
+     "metal": "Copper",
+     "uri": "ipfs://bafybeidmhjsm45ld37ve7xcajuvmkzwetdifhxiyylr7mfqusgczga7hzi/8674.json",
+     "pool_size": 4036,
+     "index": 2514,
+     "status": "offered",
+     "attempts": [
+      {
+       "hash": "CFEBAD29368ACB9779B2F4EC232F9C2249FFFBF87EF604B73A97B3CF2BEF0714",
+       "lls": 109059861,
+       "seq": 107412748
+      }
+     ],
+     "nft_id": "00181770992DB95F47B7A516192A895CCF7E2789C1167373B50C8E5F0666F3C1",
+     "offer_id": "24358ED9F4C25D8C8B4AE1FF048B9A2A7E16DD69D7ABB9C01D315C629CE4F63F",
+     "mint_tx": "CFEBAD29368ACB9779B2F4EC232F9C2249FFFBF87EF604B73A97B3CF2BEF0714"
+    }
+   ]
   }
  ],
  "rule": "pick i = SHA-256(proof/payment tx hash + validating ledger hash + byte i) mod pool size; pool = never-minted coin numbers sorted (mn_remaining.json); pool shrinks each pick",
- "updated": "2026-12-10T22:39:47.451496+00:00"
+ "updated": "2026-12-17T23:14:48.684019+00:00"
 }
