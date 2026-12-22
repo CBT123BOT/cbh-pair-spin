@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "updated_unix": 1797943271,
-  "watchdog_checked_unix": 1797943217,
+  "updated_unix": 1797943334,
+  "watchdog_checked_unix": 1797943277,
   "last_full_check_unix": 1797941080,
   "machines": {
     "pair": {
-      "state": "maintenance",
-      "code": "restarting"
+      "state": "open",
+      "code": "ok"
     },
     "vault": {
-      "state": "maintenance",
-      "code": "restarting"
+      "state": "open",
+      "code": "ok"
     },
     "slots": {
-      "state": "maintenance",
-      "code": "restarting"
+      "state": "open",
+      "code": "ok"
     },
     "coin": {
-      "state": "maintenance",
-      "code": "restarting"
+      "state": "open",
+      "code": "ok"
     },
     "vending": {
-      "state": "maintenance",
-      "code": "restarting"
+      "state": "open",
+      "code": "ok"
     }
   },
   "note": "Display only. Published by the box heartbeat from the auto-maintenance watchdog. Older than 30 minutes = treat every machine as maintenance."
