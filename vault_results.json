@@ -7,7 +7,7 @@
  },
  "stash_left": 13946,
  "coins_left": 13946,
- "giveaway_stash_in_wallet": 98,
+ "giveaway_stash_in_wallet": 94,
  "used_pairs": {
   "0907": {
    "holder": "rHcx\u2026ewT",
@@ -2608,5 +2608,5 @@
   }
  ],
  "rule": "pick i = SHA-256(proof/payment tx hash + validating ledger hash + byte i) mod pool size; pool = never-minted coin numbers sorted (mn_remaining.json); pool shrinks each pick",
- "updated": "2026-12-17T23:14:48.684019+00:00"
+ "updated": "2026-12-22T12:39:24.134816+00:00"
 }
