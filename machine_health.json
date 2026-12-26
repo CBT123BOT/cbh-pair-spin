@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_unix": 1798305313,
-  "watchdog_checked_unix": 1798305309,
-  "last_full_check_unix": 1798301822,
+  "updated_unix": 1798306037,
+  "watchdog_checked_unix": 1798305977,
+  "last_full_check_unix": 1798305435,
   "machines": {
     "pair": {
       "state": "open",
