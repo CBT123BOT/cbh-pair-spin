@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated_unix": 1798365505,
-  "watchdog_checked_unix": 1798365493,
+  "updated_unix": 1798366328,
+  "watchdog_checked_unix": 1798366277,
   "last_full_check_unix": 1798363144,
   "machines": {
     "pair": {
-      "state": "open",
-      "code": "ok"
+      "state": "maintenance",
+      "code": "catching_up"
     },
     "vault": {
       "state": "open",
@@ -21,8 +21,8 @@
       "code": "ok"
     },
     "vending": {
-      "state": "open",
-      "code": "ok"
+      "state": "maintenance",
+      "code": "catching_up"
     }
   },
   "note": "Display only. Published by the box heartbeat from the auto-maintenance watchdog. Older than 30 minutes = treat every machine as maintenance."
