@@ -5,9 +5,9 @@
   "d1": 3,
   "d2_plus": 2
  },
- "stash_left": 13946,
- "coins_left": 13946,
- "giveaway_stash_in_wallet": 94,
+ "stash_left": 13943,
+ "coins_left": 13943,
+ "giveaway_stash_in_wallet": null,
  "used_pairs": {
   "0907": {
    "holder": "rHcx\u2026ewT",
@@ -157,11 +157,11 @@
  "mn": {
   "open": true,
   "total": 14160,
-  "minted_total": 214,
-  "remaining": 13946,
+  "minted_total": 217,
+  "remaining": 13943,
   "first_wave_until": 4248,
-  "left_at_first_price": 4103,
-  "site_minted": 145,
+  "left_at_first_price": 4105,
+  "site_minted": 143,
   "special_on": true,
   "first_price_xrp": "1.11",
   "normal_price_xrp": "3.33",
@@ -2605,8 +2605,43 @@
      "mint_tx": "CFEBAD29368ACB9779B2F4EC232F9C2249FFFBF87EF604B73A97B3CF2BEF0714"
     }
    ]
+  },
+  {
+   "t": 1798559778.7933762,
+   "time_utc": "2026-12-29T15:56:18.793447+00:00",
+   "payment_tx": "AF501BB6DDE81A8398F064B7CD4BC6F896ED457169F1C4D6316596152DA8BE80",
+   "ledger_index": 109320839,
+   "buyer": "rHjt\u2026V3L",
+   "delivered": "1110000",
+   "action": "mn_mint",
+   "qty": 1,
+   "wave": "first",
+   "price_xrp": "1.11",
+   "ledger_hash": "117DA0572D46F2C6DD72671161900C6550DC586E105A60EA1F8E68CD3FA7F0F4",
+   "picks": [
+    {
+     "i": 0,
+     "type": "mint",
+     "coin": 11817,
+     "metal": "Copper",
+     "uri": "ipfs://bafybeidmhjsm45ld37ve7xcajuvmkzwetdifhxiyylr7mfqusgczga7hzi/11817.json",
+     "pool_size": 4037,
+     "index": 3390,
+     "status": "offered",
+     "attempts": [
+      {
+       "hash": "BF0122E4AB2E051D59757E86FB6C481A19717515DD31F82B774F91DDEC92D63D",
+       "lls": 109320872,
+       "seq": 107412755
+      }
+     ],
+     "nft_id": "00181770992DB95F47B7A516192A895CCF7E2789C1167373CBF25F5E0666F3C2",
+     "offer_id": "D17A39D1FE57C621407D2B57DF6E3FF4131D385D1858D9D5B057D85796E2F67A",
+     "mint_tx": "BF0122E4AB2E051D59757E86FB6C481A19717515DD31F82B774F91DDEC92D63D"
+    }
+   ]
   }
  ],
  "rule": "pick i = SHA-256(proof/payment tx hash + validating ledger hash + byte i) mod pool size; pool = never-minted coin numbers sorted (mn_remaining.json); pool shrinks each pick",
- "updated": "2026-12-22T12:39:24.134816+00:00"
+ "updated": "2026-12-29T15:56:32.906697+00:00"
 }
