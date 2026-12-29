@@ -2756,7 +2756,87 @@
    "offers": [
     "BA161F7344DCE7898D6EA41C1876A900BC071DBA7062316947C3035BFB490267"
    ]
+  },
+  {
+   "t": 1798559280.8765013,
+   "tx": "2589B2DD38F62C760D6D08A9478ABD370CD5786A0A9B2A9E07B25BD4250F6828",
+   "ledger_index": 109320723,
+   "wh": "h:45c1c2a6ac291f60",
+   "wallet": "rHjt\u2026V3L",
+   "mode": "PAID:3",
+   "delivered": "1000000",
+   "action": "lose",
+   "n": 3,
+   "spins": [
+    {
+     "i": 0,
+     "hash": "2589B2DD38F62C760D6D08A9478ABD370CD5786A0A9B2A9E07B25BD4250F6828",
+     "win": false,
+     "reels": [
+      "glasses",
+      "ho",
+      "gold"
+     ],
+     "prize": {},
+     "ticket": null,
+     "jackpot": false,
+     "grand": false,
+     "semi_grand": false,
+     "pool": null,
+     "offers": []
+    },
+    {
+     "i": 1,
+     "hash": "ADA4F0CD626DC960D7BC65E4A61C1A9A8E7F33C4F9437A6A78696130BDD52F65",
+     "win": false,
+     "reels": [
+      "copper",
+      "polaroid",
+      "bro"
+     ],
+     "prize": {},
+     "ticket": null,
+     "jackpot": false,
+     "grand": false,
+     "semi_grand": false,
+     "pool": null,
+     "offers": []
+    },
+    {
+     "i": 2,
+     "hash": "836A6F9C8D11E983031D8FE624DB04509343BB57D609556F5B2880842C35C1A3",
+     "win": false,
+     "reels": [
+      "bro",
+      "polaroid",
+      "polaroid"
+     ],
+     "prize": {},
+     "ticket": null,
+     "jackpot": false,
+     "grand": false,
+     "semi_grand": false,
+     "pool": null,
+     "offers": []
+    }
+   ],
+   "ledger_hash": "8CB93556F702E7356C469F29AC54BC77B61471CD86922F608E3F80636F9CA735",
+   "close_unix": 1798559280,
+   "pool_size": 101,
+   "pool_sha256": "f6f66a3b1a1350cc35f60d0381d03509532da3bad694e43cc7a4147a565bd225",
+   "pool": null,
+   "reels": [
+    "glasses",
+    "ho",
+    "gold"
+   ],
+   "prize": {},
+   "ticket": null,
+   "jackpot": false,
+   "grand": false,
+   "semi_grand": false,
+   "offers": []
   }
  ],
- "updated": "2026-12-22T12:39:41.919728+00:00"
+ "updated": "2026-12-29T15:48:07.236040+00:00"
 }
