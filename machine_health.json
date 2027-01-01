@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_unix": 1798787443,
-  "watchdog_checked_unix": 1798787405,
+  "updated_unix": 1798789634,
+  "watchdog_checked_unix": 1798789584,
   "last_full_check_unix": 1798786579,
   "machines": {
     "pair": {
@@ -17,8 +17,8 @@
       "code": "ok"
     },
     "coin": {
-      "state": "open",
-      "code": "ok"
+      "state": "maintenance",
+      "code": "catching_up"
     },
     "vending": {
       "state": "open",
