@@ -1,10 +1,10 @@
 {
  "wallet": "rNxAwKP3rdNTfe4ZNw1SntXCfW2U4r2XuB",
- "period": "2026-12-01",
- "month": "2026-12-01",
+ "period": "2027-01-01",
+ "month": "2027-01-01",
  "snapshot_taken": true,
  "first_snapshot_ct": "2026-10-31T00:00:00-05:00",
- "next_snapshot_ct": "2027-01-01T00:00:00-06:00",
+ "next_snapshot_ct": "2027-02-01T00:00:00-06:00",
  "free_spins": {
   "h:8f8ff34709118778": {
    "granted": 1,
@@ -26,10 +26,6 @@
    "granted": 1,
    "used": 0
   },
-  "h:e143328a7bc7a0b5": {
-   "granted": 2,
-   "used": 0
-  },
   "h:c07ea9daaecc29bf": {
    "granted": 1,
    "used": 1
@@ -44,6 +40,10 @@
   },
   "h:15900289512af046": {
    "granted": 1,
+   "used": 0
+  },
+  "h:f4ef9e1bac3c62c4": {
+   "granted": 2,
    "used": 0
   }
  },
@@ -5056,5 +5056,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T15:56:35.691275+00:00"
+ "updated": "2027-01-01T06:16:26.145218+00:00"
 }
